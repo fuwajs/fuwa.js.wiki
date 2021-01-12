@@ -6,5 +6,5 @@ Here are some great resources to learn JavaScript:
 - [TutorialsPoint](https://www.tutorialspoint.com/javascript/index.htm) \
 Yup, there's loads.
 
-Next Up: [Installation](wiki/Installation)
+Next Up: [Installation](https://github.com/Fuwajs/Fuwa.js/wiki/Installation)
 ***
