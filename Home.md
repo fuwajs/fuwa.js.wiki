@@ -1,0 +1,1 @@
+Welcome to the Fuwa.js <s>wiki</s> tutorial.
