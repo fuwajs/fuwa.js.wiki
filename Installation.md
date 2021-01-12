@@ -26,14 +26,3 @@ You can install it via a package manager like Chocolatey, Winget, or Homebrew. O
 > winget install nodejs
 ```
 
-# Fuwa
-Now that you have node (and its subsequent package manager npm) you can create a new project
-using Fuwa.js
-
-```zsh
-% mkdir my-discord-bot
-% cd my-discord-bot
-% npm init -y
-```
-
-Now you can open this in your Editor of choice and voila you should see something like this:
