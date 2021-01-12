@@ -1,5 +1,5 @@
 # IDE
-You will most likely want an IDE
+You will most likely want an IDE. Visual Studio Code
 
 # Node
 First, you need NodeJS. If you have already installed NodeJS skip this step. 
