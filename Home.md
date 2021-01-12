@@ -1,4 +1,4 @@
-Welcome to the Fuwa.js <s>wiki</s> tutorial. In this tutorial, we assume that you know *basic* JavaScript.
+Welcome to the Fuwa.js ~wiki~ tutorial. In this tutorial, we assume that you know *basic* JavaScript.
 Here are some great resources to learn JavaScript:
 - [JavaScript.info](https://javascript.info)
 - [MDN]https://developer.mozilla.org/en-US/docs/Web/JavaScript
