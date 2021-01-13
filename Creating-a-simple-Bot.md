@@ -20,5 +20,5 @@ Now open the 'my-bot' directory in your Editor of choice
 Create a new file called 'index.js'. This will be the starting point
 of your bot.
 ```js
-const fuwa = require('fuwa')
-
+const fuwa = require('fuwa.js')
+```
