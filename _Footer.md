@@ -1,5 +1,5 @@
 <div align="center">
-    <img src="https://cdn.discordapp.com/attachments/798548013319717068/801931403033706506/FuwaJS-BannerAsset_2.svg">
+    <img src="https://cdn.discordapp.com/attachments/798548013319717068/801931403033706506/FuwaJS-BannerAsset_2.svg" width="512">
     <p>The <b>new</b> way to create Discord bots.</p>
     <p>
         <a href="https://discord.gg/FGn4T9eUp5">
